@@ -1,0 +1,15 @@
+# InceptionTime, preprocessing, EDA and evaluation (Python 3.12.2).
+# Versions as in Appendix F of the thesis.
+numpy==2.0.2
+pandas==3.0.1
+scikit-learn==1.8.0
+scipy==1.17.1
+joblib==1.5.3
+pyarrow==23.0.1
+matplotlib==3.11.2
+statsmodels==0.15.0
+aeon==1.6.0
+tensorflow==2.18.1
+keras==3.15.1
+# GPU support on Apple silicon; not needed on other platforms.
+tensorflow-metal==1.2.0; sys_platform == "darwin" and platform_machine == "arm64"

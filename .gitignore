@@ -1,0 +1,8 @@
+# Data, model inputs, results and figures are not part of the repository.
+/data/
+/results/
+/figuren/
+
+__pycache__/
+*.py[cod]
+.DS_Store

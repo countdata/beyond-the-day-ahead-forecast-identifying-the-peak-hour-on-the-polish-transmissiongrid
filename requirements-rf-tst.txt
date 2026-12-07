@@ -1,0 +1,12 @@
+# Random Forest and Time Series Transformer (Python 3.12.2).
+# Versions as in Appendix F of the thesis.
+numpy==2.5.4
+pandas==3.1.1
+scikit-learn==1.7.2
+scipy==1.18.1
+joblib==1.6.0
+pyarrow==26.0.1
+matplotlib==3.11.2
+torch==2.15.0
+fastai==2.8.12
+tsai==1.0.1
